@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="index.js"></script>
+</head>
+ <body>
+  <!---- <div>
+        <p id="one"> hello</p>
+        
+    </div>
+    <script>
+        var para=document.getElementById("one")
+        para.textContent="bye"
+    </script>
+    <div>
+        <h1 id="vrt">welcome to my page</h1>
+    </div>
+    <script>
+        var dinesh=document.getElementById("vrt")
+        console.log(dinesh.textContent)
+        dinesh.textContent="mahilai"
+    </script> 
+  <div>
+    <h1 id="one"> hello world</h1>
+    <button onclick="change()"> change</button>
+  </div>
+  <script>
+    var h1=document.getElementById("one")
+    function change(){
+        h1.var box1value=number(bo1.value)
+    var box2value=number(box1.value)="bye world"
+    }
+  </script>
+  <input id="num1">
+  <input id="num2">
+  <button onclick="result()">add</button>
+  <p id="remain">result</p>
+   </body>
+  <script>
+    var box1=document.getElementById("num1")
+    var box2=document.getElementById("num2")
+    var reuse=document.getElementById("remain")
+    function result(){
+        var box11=Number(box1.value)
+        var box22=Number(box2.value)
+        var Sum=box11*box22
+        console.log("sum")
+        reuse.textContent=Sum
+    }
+  </script>
+  <h1 id="one"> guess the number of value</h1>
+  <input id="two">
+  <button onclick="result()">check</button>
+  <p id="three">you are wrong/correct </p>
+  <p id="four"> score:10</p>
+  <script>
+    var head= document.getElementById("one")
+    var body = document.getElementById("two")
+    var leg= document.getElementById("three")
+    var feet= document.getElementById("four")
+    var random=Math.floor(Math.random()*10)+1
+    var totalscore=10
+    function result(){
+        var enternumber=two.value
+        if(random==enternumber){
+            console.log("rigth")
+            leg.textContent="RIGTH"
+        }
+        else{
+            console.log("wrong")
+            leg.textContent="wrong"
+            totalscore=totalscore-1
+            feet.textContent="score:"+totalscore
+        }
+
+    }
+
+  </script>
+  <div id="one"></div>
+  <button onclick="change()">change color</button>
+  <style>
+    div{
+       background-color:black ;
+       height: 200px;
+       width: 200px;
+    }
+  </style>
+  <script>
+    var box=document.getElementById("one")
+    function change(){
+        box.style.background="red"
+
+    }
+  </script>
+  <input id="one">
+  <button onclick="result()">check </button>
+  <h1 id="two">hello</h1><br>
+  <script>
+    var one=document.getElementById("one")
+    var two=document.getElementById("two")
+    function result(){
+        two.prepend("hello")
+    }
+  </script>
+  <h1 id="one">name:</h1>
+  <button onclick="update(event)">john</button>
+  <button onclick="update(event)">vrt</button>
+  <button onclick="update(event)">mkt</button>
+  <h1 id="two" onclick="result(event)">name:</h1>
+  <h1 id="three"onclick="result(event)">name:</h1>
+  <h1 id="four"onclick="result(event)">name:</h1>
+</body>
+<script>
+    var box=document.getElementById("one")
+    var two=document.getElementById("two")
+    var three=document.getElementById("three")
+    var four=document.getElementById("four")
+    function  update(event){
+         box.textContent=event.target.textContent
+         
+    }
+    function result(event){
+        event.target.remove()
+    }
+</script>
+ <div class="one">
+    <h1>hello</h1>
+ </div>
+ <h1 class="ok">hello</h1>
+ <h1 class="ok">bye</h1>
+ <script>
+    var div=document.querySelectorAll(".ok")
+    for(count=0;count< div.length;count++)
+    {
+    console.log(div[count].textContent)
+    }
+ </script>
+  <body>
+    <script>
+      var fruits=["apple","orange","banana","grape"]
+      
+
+      for(count=0;count<fruits.length;count++)
+      {
+       console.log( fruits[count]) 
+      }
+    </script>
+     <input id="two">
+     <button onclick="add()">add</button>
+     <ul  id="one">
+
+      <li>hello
+          <button onclick="deleted(event)">delete</button>
+      </li>
+
+     </ul>
+
+     <script>
+      var one=document.getElementById("one")
+      var two=document.getElementById("two")
+      function add(){
+         
+        var list=document.createElement("li")
+        list.innerHTML=two.value+"<button onclick='deleted(event)'>deleted</button>"
+        one.append(list)
+      }
+       function deleted(event)
+       {
+           event.target.parentElement.remove()
+       }
+     </script>
+     
+     <form >
+      
+        <h1>student form</h1>
+      </centre>
+      <table border="1"> 
+         <tr>
+          <td>name</td>
+          <td><input type="text" placeholder="enter your name"></td>
+         </tr>
+         <tr>
+          <td>age</td>
+          <td><input type="number" placeholder=" your age"></td>
+         </tr>
+         <tr>
+          <td>gender</td>
+          <td><input type="radio" value="male"value="male"></td>
+         </tr>
+         <tr>
+          <td>
+         <button>save</button>
+          </td>
+         </tr>
+      </table>
+     </form>
+     </centre>-->
+     <h1> my website</h1>
+  </body>
+
+</html>
